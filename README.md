@@ -119,19 +119,17 @@ status: Building & shipping every day
 <!--                       GITHUB STATS                            -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-### 📊 GitHub Stats
-
 <p align="center">
-<img width="390" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=2164312714-svg&theme=tokyonight" alt="GitHub stats" />
-<img width="390" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=2164312714-svg&theme=tokyonight&utcOffset=8" alt="Productive time" />
+<img width="800" src="assets/stats-wave.gif" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-<img width="800" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=2164312714-svg&theme=tokyonight" alt="GitHub profile details" />
+<img width="390" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=2164312714-svg&theme=default&title_color=2A103A&text_color=57606A&bg_color=FFFFFF&border_color=D0D7DE&icon_color=FF6FB5&chart_color=FF6FB5" alt="GitHub stats" />
+<img width="390" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=2164312714-svg&theme=default&utcOffset=8&title_color=2A103A&text_color=57606A&bg_color=FFFFFF&border_color=D0D7DE&icon_color=FF6FB5&chart_color=FF6FB5" alt="Productive time" />
 </p>
 
 <p align="center">
-<img width="350" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=2164312714-svg&theme=tokyonight" alt="Top languages by repository" />
+<img width="800" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=2164312714-svg&theme=default&title_color=2A103A&text_color=57606A&bg_color=FFFFFF&border_color=D0D7DE&icon_color=FF6FB5&chart_color=FF6FB5" alt="GitHub profile details" />
 </p>
 
 ---
