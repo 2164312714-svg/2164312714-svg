@@ -17,7 +17,8 @@ $requiredIcons = @(
     'github-actions.svg',
     'postman.svg',
     'prometheus.svg',
-    'grafana.svg'
+    'grafana.svg',
+    'stats-wave.svg'
 )
 
 foreach ($icon in $requiredIcons) {
@@ -39,6 +40,29 @@ foreach ($icon in $requiredIcons) {
 
     if ($readme -notmatch [regex]::Escape($relativePath)) {
         $errors.Add("Icon is not referenced by README.md: $relativePath")
+    }
+}
+
+$summaryCardCount = [regex]::Matches(
+    $readme,
+    'https://github-profile-summary-cards\.vercel\.app/api/cards/'
+).Count
+if ($summaryCardCount -ne 4) {
+    $errors.Add("Expected 4 summary cards, found $summaryCardCount")
+}
+
+$requiredCardParameters = @(
+    'title_color=2A103A',
+    'text_color=57606A',
+    'bg_color=FFFFFF',
+    'border_color=D0D7DE',
+    'icon_color=FF6FB5',
+    'chart_color=FF6FB5'
+)
+foreach ($parameter in $requiredCardParameters) {
+    $count = [regex]::Matches($readme, [regex]::Escape($parameter)).Count
+    if ($count -ne 4) {
+        $errors.Add("Expected $parameter on 4 summary cards, found $count")
     }
 }
 
