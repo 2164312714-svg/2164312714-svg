@@ -74,43 +74,43 @@ status: Building & shipping every day
 
 <p>
 <img src="https://go-skill-icons.vercel.app/api/icons?i=rust,ts,py,js,kotlin,java,go&theme=dark">
-<img src="https://img.shields.io/badge/SQL-Database-FF6FB5?style=flat-square&logo=mysql&logoColor=white" />
+<img src="assets/icons/mysql.svg" width="48" height="48" alt="SQL / MySQL" title="SQL / MySQL" />
 </p>
 
 **⚙️ 后端 & 数据库**
 
 <p>
 <img src="https://go-skill-icons.vercel.app/api/icons?i=postgres,redis,nginx,docker,linux&theme=dark">
-<img src="https://img.shields.io/badge/GraphQL-API-FF6FB5?style=flat-square&logo=graphql&logoColor=white" />
-<img src="https://img.shields.io/badge/Axum-Rust_Web-FF6FB5?style=flat-square" />
-<img src="https://img.shields.io/badge/Leptos-Rust_UI-FF6FB5?style=flat-square" />
+<img src="assets/icons/graphql.svg" width="48" height="48" alt="GraphQL" title="GraphQL" />
+<img src="assets/icons/axum.svg" width="48" height="48" alt="Axum" title="Axum" />
+<img src="assets/icons/leptos.svg" width="48" height="48" alt="Leptos" title="Leptos" />
 </p>
 
 **📱 前端 & 桌面**
 
 <p>
 <img src="https://go-skill-icons.vercel.app/api/icons?i=vue,tauri,vite,nodejs,html,css,tailwind&theme=dark">
-<img src="https://img.shields.io/badge/Sass-CSS-FF6FB5?style=flat-square&logo=sass&logoColor=white" />
+<img src="assets/icons/sass.svg" width="48" height="48" alt="Sass" title="Sass" />
 </p>
 
 **🧠 AI & Agent**
 
 <p>
 <img src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt,claude,ollama,mcp,langchain&theme=dark">
-<img src="https://img.shields.io/badge/GitHub_Copilot-AI-FF6FB5?style=flat-square&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Cursor-AI_IDE-FF6FB5?style=flat-square&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/AstrBot-Plugin_Author-FF6FB5?style=flat-square" />
-<img src="https://img.shields.io/badge/Rust-Full_stack-FF6FB5?style=flat-square" />
+<img src="assets/icons/github-copilot.svg" width="48" height="48" alt="GitHub Copilot" title="GitHub Copilot" />
+<img src="assets/icons/cursor.svg" width="48" height="48" alt="Cursor" title="Cursor" />
+<img src="assets/icons/astrbot.svg" width="48" height="48" alt="AstrBot" title="AstrBot" />
+<img src="assets/icons/axum.svg" width="48" height="48" alt="Rust full stack" title="Rust full stack" />
 </p>
 
 **🐳 DevOps & 工程化**
 
 <p>
 <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,vscode,vim&theme=dark">
-<img src="https://img.shields.io/badge/GitHub_Actions-CI%2FCD-FF6FB5?style=flat-square&logo=githubactions&logoColor=white" />
-<img src="https://img.shields.io/badge/Postman-API-FF6FB5?style=flat-square&logo=postman&logoColor=white" />
-<img src="https://img.shields.io/badge/Prometheus-Monitoring-FF6FB5?style=flat-square&logo=prometheus&logoColor=white" />
-<img src="https://img.shields.io/badge/Grafana-Dashboard-FF6FB5?style=flat-square&logo=grafana&logoColor=white" />
+<img src="assets/icons/github-actions.svg" width="48" height="48" alt="GitHub Actions" title="GitHub Actions" />
+<img src="assets/icons/postman.svg" width="48" height="48" alt="Postman" title="Postman" />
+<img src="assets/icons/prometheus.svg" width="48" height="48" alt="Prometheus" title="Prometheus" />
+<img src="assets/icons/grafana.svg" width="48" height="48" alt="Grafana" title="Grafana" />
 </p>
 
 ---
