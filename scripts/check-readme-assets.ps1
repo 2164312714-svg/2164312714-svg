@@ -17,8 +17,7 @@ $requiredIcons = @(
     'github-actions.svg',
     'postman.svg',
     'prometheus.svg',
-    'grafana.svg',
-    'stats-wave.svg'
+    'grafana.svg'
 )
 
 foreach ($icon in $requiredIcons) {
@@ -40,6 +39,28 @@ foreach ($icon in $requiredIcons) {
 
     if ($readme -notmatch [regex]::Escape($relativePath)) {
         $errors.Add("Icon is not referenced by README.md: $relativePath")
+    }
+}
+
+$requiredVisualAssets = @('stats-wave.gif')
+foreach ($asset in $requiredVisualAssets) {
+    $relativePath = "assets/$asset"
+    $assetPath = Join-Path $repoRoot $relativePath
+    if (-not (Test-Path -LiteralPath $assetPath -PathType Leaf)) {
+        $errors.Add("Missing visual asset: $relativePath")
+        continue
+    }
+
+    $header = [System.Text.Encoding]::ASCII.GetString(
+        [System.IO.File]::ReadAllBytes($assetPath),
+        0,
+        6
+    )
+    if ($header -notin @('GIF87a', 'GIF89a')) {
+        $errors.Add("Invalid GIF header: $relativePath")
+    }
+    if ($readme -notmatch [regex]::Escape($relativePath)) {
+        $errors.Add("Visual asset is not referenced by README.md: $relativePath")
     }
 }
 
@@ -87,4 +108,4 @@ if ($errors.Count -gt 0) {
     exit 1
 }
 
-Write-Host "README asset check passed: $($requiredIcons.Count) local icons and $($remoteImages.Count) remote images."
+Write-Host "README asset check passed: $($requiredIcons.Count) local icons, $($requiredVisualAssets.Count) local visual asset, and $($remoteImages.Count) remote images."
