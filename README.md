@@ -122,16 +122,16 @@ status: Building & shipping every day
 ### 📊 GitHub Stats
 
 <p align="center">
-<img width="390" src="https://github-readme-stats.vercel.app/api?username=2164312714-svg&theme=tokyonight&show_icons=true&hide_border=true&show=reviews&rank_icon=github" />
-<img width="390" src="https://streak-stats.demolab.com?user=2164312714-svg&theme=tokyonight&hide_border=true" />
+<img width="390" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=2164312714-svg&theme=tokyonight" alt="GitHub stats" />
+<img width="390" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=2164312714-svg&theme=tokyonight&utcOffset=8" alt="Productive time" />
 </p>
 
 <p align="center">
-<img width="800" src="https://github-readme-activity-graph.vercel.app/graph?username=2164312714-svg&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" />
+<img width="800" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=2164312714-svg&theme=tokyonight" alt="GitHub profile details" />
 </p>
 
 <p align="center">
-<img width="350" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2164312714-svg&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" />
+<img width="350" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=2164312714-svg&theme=tokyonight" alt="Top languages by repository" />
 </p>
 
 ---
@@ -144,11 +144,16 @@ status: Building & shipping every day
 
 <p align="center">
 <a href="https://github.com/2164312714-svg/astrbot_plugin_scdnimg_bed">
-  <img width="380" src="https://github-readme-stats.vercel.app/api/pin/?username=2164312714-svg&repo=astrbot_plugin_scdnimg_bed&theme=tokyonight&hide_border=true" />
+  <img src="https://img.shields.io/badge/AstrBot-SCDN%20Image%20Bed-FF6FB5?style=for-the-badge&logo=python&logoColor=white" alt="AstrBot SCDN Image Bed" />
 </a>
 <a href="https://github.com/2164312714-svg/astrbot_plugin_newapi_report">
-  <img width="380" src="https://github-readme-stats.vercel.app/api/pin/?username=2164312714-svg&repo=astrbot_plugin_newapi_report&theme=tokyonight&hide_border=true" />
+  <img src="https://img.shields.io/badge/AstrBot-New--API%20Report-FF6FB5?style=for-the-badge&logo=python&logoColor=white" alt="AstrBot New-API Report" />
 </a>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/github/stars/2164312714-svg/astrbot_plugin_scdnimg_bed?style=for-the-badge&color=FF6FB5" alt="SCDN Image Bed stars" />
+<img src="https://img.shields.io/github/stars/2164312714-svg/astrbot_plugin_newapi_report?style=for-the-badge&color=FF6FB5" alt="New-API Report stars" />
 </p>
 
 <p align="center">

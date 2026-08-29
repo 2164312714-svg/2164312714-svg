@@ -4,7 +4,7 @@
 
 **Goal:** Replace text-only technology badges with recognizable local SVG icons and replace every currently failing profile-card endpoint with a healthy render.
 
-**Architecture:** `README.md` remains the only presentation file. Brand assets are vendored under `assets/icons/`, their provenance is recorded in `assets/icons/SOURCES.md`, and a PowerShell verification script checks required files, SVG validity, and remote image responses. Healthy `github-profile-summary-cards` endpoints replace the suspended stats service; project cards become healthy dynamic Shields.io links.
+**Architecture:** `README.md` remains the only presentation file. Brand assets are vendored under `assets/icons/`, their provenance is recorded in `assets/icons/SOURCES.md`, and a PowerShell verification script checks required files, SVG validity, and remote image responses. Healthy `github-profile-summary-cards` endpoints replace the suspended and intermittently timing-out stats services; project cards become healthy dynamic Shields.io links.
 
 **Tech Stack:** GitHub-flavored Markdown, HTML `<img>` elements, SVG assets, PowerShell 7, GitHub/Devicon/Simple Icons assets, Vercel-hosted profile cards.
 
@@ -257,12 +257,13 @@ git commit -m "fix(profile): show icons for every technology"
 
 - [ ] **Step 1: Replace the GitHub Stats block**
 
-Use the currently healthy summary-card service and retain the healthy streak card:
+Use one currently healthy summary-card service for the full block, including a
+productive-time card configured for UTC+8:
 
 ```html
 <p align="center">
 <img width="390" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=2164312714-svg&theme=tokyonight" alt="GitHub stats" />
-<img width="390" src="https://streak-stats.demolab.com?user=2164312714-svg&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img width="390" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=2164312714-svg&theme=tokyonight&utcOffset=8" alt="Productive time" />
 </p>
 
 <p align="center">
