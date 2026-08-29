@@ -68,8 +68,8 @@ $summaryCardCount = [regex]::Matches(
     $readme,
     'https://github-profile-summary-cards\.vercel\.app/api/cards/'
 ).Count
-if ($summaryCardCount -ne 4) {
-    $errors.Add("Expected 4 summary cards, found $summaryCardCount")
+if ($summaryCardCount -ne 3) {
+    $errors.Add("Expected 3 summary cards, found $summaryCardCount")
 }
 
 $requiredCardParameters = @(
@@ -82,8 +82,8 @@ $requiredCardParameters = @(
 )
 foreach ($parameter in $requiredCardParameters) {
     $count = [regex]::Matches($readme, [regex]::Escape($parameter)).Count
-    if ($count -ne 4) {
-        $errors.Add("Expected $parameter on 4 summary cards, found $count")
+    if ($count -ne 3) {
+        $errors.Add("Expected $parameter on 3 summary cards, found $count")
     }
 }
 
