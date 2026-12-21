@@ -183,6 +183,8 @@ status: Building & shipping every day
 
 ---
 
+<p align="center"><small>Original text, scripts and artwork · <a href="https://github.com/2164312714-svg/2164312714-svg/blob/main/LICENSE">MITNC-1.0</a> · <a href="https://github.com/2164312714-svg/2164312714-svg/blob/main/assets/icons/SOURCES.md">Icon credits</a>. Third-party assets retain their own terms.</small></p>
+
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--                        FOOTER BANNER                          -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
