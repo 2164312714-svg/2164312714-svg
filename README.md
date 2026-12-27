@@ -73,44 +73,82 @@ status: Building & shipping every day
 **💻 编程语言**
 
 <p>
-<img src="assets/icons/stack-languages.svg">
+<img src="assets/icons/stack-languages-rust.svg" alt="Rust, TypeScript, Python, JavaScript, Kotlin, Java" title="Rust, TypeScript, Python, JavaScript, Kotlin, Java" />
+<img src="assets/icons/stack-languages-golang.svg" alt="Go" title="Go" />
 <img src="assets/icons/mysql.svg" width="48" height="48" alt="SQL / MySQL" title="SQL / MySQL" />
+<img src="assets/icons/stack-languages-c.svg" alt="C, C++" title="C, C++" />
+<img src="assets/icons/stack-languages-cs.svg" alt="C#, Swift, Dart, PHP, Ruby, Lua" title="C#, Swift, Dart, PHP, Ruby, Lua" />
+<img src="assets/icons/stack-languages-bash.svg" alt="Bash, PowerShell, Perl, R, Julia" title="Bash, PowerShell, Perl, R, Julia" />
+<img src="assets/icons/stack-languages-scala.svg" alt="Scala, Elixir, Erlang, Haskell, Clojure" title="Scala, Elixir, Erlang, Haskell, Clojure" />
+<img src="assets/icons/stack-languages-zig.svg" alt="Zig, Nim, OCaml, Solidity, Assembly, WebAssembly" title="Zig, Nim, OCaml, Solidity, Assembly, WebAssembly" />
 </p>
 
 **⚙️ 后端 & 数据库**
 
 <p>
-<img src="assets/icons/stack-backend.svg">
+<img src="assets/icons/stack-backend-postgresql.svg" alt="PostgreSQL, Redis, NGINX" title="PostgreSQL, Redis, NGINX" />
+<img src="assets/icons/stack-backend-docker.svg" alt="Docker, Linux" title="Docker, Linux" />
 <img src="assets/icons/graphql.svg" width="48" height="48" alt="GraphQL" title="GraphQL" />
 <img src="assets/icons/axum.svg" width="48" height="48" alt="Axum" title="Axum" />
 <img src="assets/icons/leptos.svg" width="48" height="48" alt="Leptos" title="Leptos" />
+<img src="assets/icons/stack-backend-tokiors.svg" alt="Tokio, Actix" title="Tokio, Actix" />
+<img src="assets/icons/stack-backend-rocket.svg" alt="Rocket, Gin, Spring, Ktor, .NET, gRPC" title="Rocket, Gin, Spring, Ktor, .NET, gRPC" />
+<img src="assets/icons/stack-backend-fastapi.svg" alt="FastAPI, Django, Flask, Express.js, NestJS, Fastify" title="FastAPI, Django, Flask, Express.js, NestJS, Fastify" />
+<img src="assets/icons/stack-backend-hono.svg" alt="Hono, Bun, Deno, Laravel, Rails" title="Hono, Bun, Deno, Laravel, Rails" />
+<img src="assets/icons/stack-backend-caddy.svg" alt="Caddy, RabbitMQ, Kafka, Socket.IO, Swagger" title="Caddy, RabbitMQ, Kafka, Socket.IO, Swagger" />
+<img src="assets/icons/stack-backend-sqlite.svg" alt="SQLite, MariaDB, MongoDB, SQL Server, Oracle" title="SQLite, MariaDB, MongoDB, SQL Server, Oracle" />
+<img src="assets/icons/stack-backend-cassandra.svg" alt="Cassandra, ClickHouse, Elasticsearch, Neo4j, DuckDB" title="Cassandra, ClickHouse, Elasticsearch, Neo4j, DuckDB" />
+<img src="assets/icons/stack-backend-dynamodb.svg" alt="DynamoDB, Supabase, Firebase, Prisma, SQLAlchemy, Drizzle" title="DynamoDB, Supabase, Firebase, Prisma, SQLAlchemy, Drizzle" />
 </p>
 
 **📱 前端 & 桌面**
 
 <p>
-<img src="assets/icons/stack-frontend.svg">
+<img src="assets/icons/stack-frontend-vuejs.svg" alt="Vue.js, Tauri, Vite, Node.js, HTML, CSS" title="Vue.js, Tauri, Vite, Node.js, HTML, CSS" />
+<img src="assets/icons/stack-frontend-tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" />
 <img src="assets/icons/sass.svg" width="48" height="48" alt="Sass" title="Sass" />
+<img src="assets/icons/stack-frontend-react.svg" alt="React, Next.js" title="React, Next.js" />
+<img src="assets/icons/stack-frontend-nuxtjs.svg" alt="Nuxt, Angular, Svelte, Astro, SolidJS, Remix" title="Nuxt, Angular, Svelte, Astro, SolidJS, Remix" />
+<img src="assets/icons/stack-frontend-redux.svg" alt="Redux, Pinia, TanStack, jQuery, htmx, Axios" title="Redux, Pinia, TanStack, jQuery, htmx, Axios" />
+<img src="assets/icons/stack-frontend-bootstrap.svg" alt="Bootstrap, Material UI, Ant Design, Element Plus, shadcn/ui" title="Bootstrap, Material UI, Ant Design, Element Plus, shadcn/ui" />
+<img src="assets/icons/stack-frontend-daisyui.svg" alt="daisyUI, Less, UnoCSS, styled-components, Figma" title="daisyUI, Less, UnoCSS, styled-components, Figma" />
+<img src="assets/icons/stack-frontend-electron.svg" alt="Electron, Wails, Flutter, React Native, Expo" title="Electron, Wails, Flutter, React Native, Expo" />
+<img src="assets/icons/stack-frontend-android.svg" alt="Android, Jetpack Compose, Xcode, Qt, Avalonia UI" title="Android, Jetpack Compose, Xcode, Qt, Avalonia UI" />
+<img src="assets/icons/stack-frontend-threejs.svg" alt="Three.js, D3.js, GSAP, Unity, Unreal Engine, Godot" title="Three.js, D3.js, GSAP, Unity, Unreal Engine, Godot" />
 </p>
 
 **🧠 AI & Agent**
 
 <p>
-<img src="assets/icons/stack-agents.svg">
+<img src="assets/icons/stack-agents-chatgpt.svg" alt="ChatGPT, Claude, Ollama" title="ChatGPT, Claude, Ollama" />
+<img src="assets/icons/stack-agents-mcp.svg" alt="MCP, LangChain" title="MCP, LangChain" />
 <img src="assets/icons/github-copilot.svg" width="48" height="48" alt="GitHub Copilot" title="GitHub Copilot" />
 <img src="assets/icons/cursor.svg" width="48" height="48" alt="Cursor" title="Cursor" />
 <img src="assets/icons/astrbot.svg" width="48" height="48" alt="AstrBot" title="AstrBot" />
 <img src="assets/icons/axum.svg" width="48" height="48" alt="Rust full stack" title="Rust full stack" />
+<img src="assets/icons/stack-agents-gemini.svg" alt="Gemini" title="Gemini" />
+<img src="assets/icons/stack-agents-deepseek.svg" alt="DeepSeek, Mistral AI, Grok, Hugging Face, LM Studio, Codex" title="DeepSeek, Mistral AI, Grok, Hugging Face, LM Studio, Codex" />
+<img src="assets/icons/stack-agents-llamaindex.svg" alt="LlamaIndex, CrewAI, n8n, Gradio, Streamlit" title="LlamaIndex, CrewAI, n8n, Gradio, Streamlit" />
+<img src="assets/icons/stack-agents-pytorch.svg" alt="PyTorch, TensorFlow, JAX, scikit-learn, OpenCV" title="PyTorch, TensorFlow, JAX, scikit-learn, OpenCV" />
+<img src="assets/icons/stack-agents-cuda.svg" alt="CUDA, NumPy, pandas, Jupyter, Milvus, Qdrant" title="CUDA, NumPy, pandas, Jupyter, Milvus, Qdrant" />
 </p>
 
 **🐳 DevOps & 工程化**
 
 <p>
-<img src="assets/icons/stack-devops.svg">
+<img src="assets/icons/stack-devops.svg" alt="Git, GitHub, VS Code, Vim" title="Git, GitHub, VS Code, Vim" />
 <img src="assets/icons/github-actions.svg" width="48" height="48" alt="GitHub Actions" title="GitHub Actions" />
 <img src="assets/icons/postman.svg" width="48" height="48" alt="Postman" title="Postman" />
 <img src="assets/icons/prometheus.svg" width="48" height="48" alt="Prometheus" title="Prometheus" />
 <img src="assets/icons/grafana.svg" width="48" height="48" alt="Grafana" title="Grafana" />
+<img src="assets/icons/stack-devops-gitlab.svg" alt="GitLab, Jenkins, Kubernetes, Helm" title="GitLab, Jenkins, Kubernetes, Helm" />
+<img src="assets/icons/stack-devops-terraform.svg" alt="Terraform, Ansible, Argo CD, OpenTelemetry" title="Terraform, Ansible, Argo CD, OpenTelemetry" />
+<img src="assets/icons/stack-devops-cloudflare.svg" alt="Cloudflare, Cloudflare Workers, AWS, Azure, Google Cloud" title="Cloudflare, Cloudflare Workers, AWS, Azure, Google Cloud" />
+<img src="assets/icons/stack-devops-vercel.svg" alt="Vercel, Netlify, DigitalOcean, Ubuntu, Debian" title="Vercel, Netlify, DigitalOcean, Ubuntu, Debian" />
+<img src="assets/icons/stack-devops-arch.svg" alt="Arch Linux, Windows, macOS, WSL, Proxmox, Tailscale" title="Arch Linux, Windows, macOS, WSL, Proxmox, Tailscale" />
+<img src="assets/icons/stack-devops-npm.svg" alt="npm, pnpm, Yarn, webpack, Rollup" title="npm, pnpm, Yarn, webpack, Rollup" />
+<img src="assets/icons/stack-devops-babel.svg" alt="Babel, ESLint, Prettier, CMake, Maven" title="Babel, ESLint, Prettier, CMake, Maven" />
+<img src="assets/icons/stack-devops-gradle.svg" alt="Gradle, Jest, Vitest, pytest, Playwright, Cypress" title="Gradle, Jest, Vitest, pytest, Playwright, Cypress" />
 </p>
 
 ---
