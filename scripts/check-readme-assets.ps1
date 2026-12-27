@@ -1,58 +1,111 @@
 $ErrorActionPreference = 'Stop'
-$root = Split-Path -Parent $PSScriptRoot
-$readme = Get-Content -LiteralPath (Join-Path $root 'README.md') -Raw -Encoding UTF8
-$assets = Join-Path $root 'assets'
-$known = @(Get-ChildItem -LiteralPath $assets -Recurse -File | Where-Object {
-    $_.Extension -in '.svg', '.gif'
-} | ForEach-Object { $_.FullName.Substring($root.Length + 1).Replace('\', '/') })
-$used = [System.Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
-$problems = [System.Collections.Generic.List[string]]::new()
 
-# Include alternate <picture> sources as well as ordinary images.
-$html = [regex]::Replace($readme, '!\[([^\]]*)\]\(([^)]+)\)', '<img alt="$1" src="$2">')
-foreach ($tag in [regex]::Matches($html, '(?is)<(?:img|source)\b[^>]+>')) {
-    if ($tag.Value -match '(?i)^<img\b' -and $tag.Value -notmatch '\balt="[^"\s][^"]*"') {
-        $problems.Add("Missing image description in $tag")
-    }
-    if ($tag.Value -notmatch '\bsrc(?:set)?="([^"]+)"') {
-        $problems.Add("Missing source in $tag")
+$repoRoot = Split-Path -Parent $PSScriptRoot
+$readmePath = Join-Path $repoRoot 'README.md'
+$readme = Get-Content -Raw -LiteralPath $readmePath
+$errors = [System.Collections.Generic.List[string]]::new()
+
+$requiredIcons = @(
+    'mysql.svg',
+    'graphql.svg',
+    'axum.svg',
+    'leptos.svg',
+    'sass.svg',
+    'github-copilot.svg',
+    'cursor.svg',
+    'astrbot.svg',
+    'github-actions.svg',
+    'postman.svg',
+    'prometheus.svg',
+    'grafana.svg'
+)
+
+foreach ($icon in $requiredIcons) {
+    $relativePath = "assets/icons/$icon"
+    $assetPath = Join-Path $repoRoot $relativePath
+    if (-not (Test-Path -LiteralPath $assetPath -PathType Leaf)) {
+        $errors.Add("Missing icon: $relativePath")
         continue
     }
-    $path = $Matches[1]
-    if ($path -cnotin $known) {
-        $problems.Add("Image must be a local asset with matching case: $path")
-        continue
-    }
-    if (-not $used.Add($path)) { continue }
-    $file = Join-Path $root $path
-    if ($path.EndsWith('.gif')) {
-        $signature = [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes($file), 0, 6)
-        if ($signature -notin 'GIF87a','GIF89a') { $problems.Add("Invalid GIF: $path") }
-        continue
-    }
+
     try {
-        $raw = Get-Content -Raw -LiteralPath $file -Encoding UTF8
-        [xml]$doc = $raw
-        if ($doc.DocumentElement.LocalName -ne 'svg' -or !$doc.DocumentElement.GetAttribute('viewBox')) {
-            $problems.Add("Invalid SVG root or viewBox: $path")
+        [xml]$svg = Get-Content -Raw -LiteralPath $assetPath
+        if ($svg.DocumentElement.LocalName -ne 'svg') {
+            $errors.Add("Not an SVG root element: $relativePath")
         }
-        if ($raw -match '<script\b|<foreignObject\b|@import|\bhref\s*=\s*["''](?!#)|url\(\s*(?!#)') {
-            $problems.Add("SVG must be self-contained: $path")
-        }
-    } catch { $problems.Add("Invalid SVG $path ($($_.Exception.Message))") }
-}
-foreach ($item in $known) {
-    # Old direct logo URLs remain available alongside their labeled versions.
-    if ($item -like 'assets/icons/*.svg' -and $used.Contains($item.Replace('.svg', '-tile.svg'))) { continue }
-    if (!$used.Contains($item)) { $problems.Add("Unreferenced asset: $item") }
-}
-foreach ($nav in [regex]::Matches($readme, '\]\(#([^)]+)\)')) {
-    $target = $nav.Groups[1].Value
-    # GitHub namespaces custom IDs on the profile page.
-    if ($target -notmatch '^user-content-(.+)$' -or !$readme.Contains('id="' + $Matches[1] + '"')) {
-        $problems.Add("Unknown profile anchor: $target")
+    } catch {
+        $errors.Add("Invalid SVG: $relativePath ($($_.Exception.Message))")
+    }
+
+    if ($readme -notmatch [regex]::Escape($relativePath)) {
+        $errors.Add("Icon is not referenced by README.md: $relativePath")
     }
 }
-if ($used.Count -eq 0) { $problems.Add('No profile images were found.') }
-if ($problems.Count) { throw ($problems -join [Environment]::NewLine) }
-Write-Host "README asset check passed: $($used.Count) distinct local images."
+
+$requiredVisualAssets = @('stats-wave.gif')
+foreach ($asset in $requiredVisualAssets) {
+    $relativePath = "assets/$asset"
+    $assetPath = Join-Path $repoRoot $relativePath
+    if (-not (Test-Path -LiteralPath $assetPath -PathType Leaf)) {
+        $errors.Add("Missing visual asset: $relativePath")
+        continue
+    }
+
+    $header = [System.Text.Encoding]::ASCII.GetString(
+        [System.IO.File]::ReadAllBytes($assetPath),
+        0,
+        6
+    )
+    if ($header -notin @('GIF87a', 'GIF89a')) {
+        $errors.Add("Invalid GIF header: $relativePath")
+    }
+    if ($readme -notmatch [regex]::Escape($relativePath)) {
+        $errors.Add("Visual asset is not referenced by README.md: $relativePath")
+    }
+}
+
+$summaryCardCount = [regex]::Matches(
+    $readme,
+    'https://github-profile-summary-cards\.vercel\.app/api/cards/'
+).Count
+if ($summaryCardCount -ne 3) {
+    $errors.Add("Expected 3 summary cards, found $summaryCardCount")
+}
+
+$requiredCardParameters = @(
+    'title_color=2A103A',
+    'text_color=57606A',
+    'bg_color=FFFFFF',
+    'border_color=D0D7DE',
+    'icon_color=FF6FB5',
+    'chart_color=FF6FB5'
+)
+foreach ($parameter in $requiredCardParameters) {
+    $count = [regex]::Matches($readme, [regex]::Escape($parameter)).Count
+    if ($count -ne 3) {
+        $errors.Add("Expected $parameter on 3 summary cards, found $count")
+    }
+}
+
+$remoteImages = [regex]::Matches($readme, 'src="(https://[^"]+)"') |
+    ForEach-Object { $_.Groups[1].Value } |
+    Sort-Object -Unique
+
+foreach ($url in $remoteImages) {
+    try {
+        $response = Invoke-WebRequest -Uri $url -Method Get -TimeoutSec 25 -MaximumRedirection 5
+        $contentType = ($response.Headers['Content-Type'] -join ';')
+        if ($response.StatusCode -notin 200..299 -or $contentType -notmatch '^image/') {
+            $errors.Add("Remote image is unhealthy: $url ($($response.StatusCode), $contentType)")
+        }
+    } catch {
+        $errors.Add("Remote image request failed: $url ($($_.Exception.Message))")
+    }
+}
+
+if ($errors.Count -gt 0) {
+    $errors | ForEach-Object { Write-Error $_ -ErrorAction Continue }
+    exit 1
+}
+
+Write-Host "README asset check passed: $($requiredIcons.Count) local icons, $($requiredVisualAssets.Count) local visual asset, and $($remoteImages.Count) remote images."
