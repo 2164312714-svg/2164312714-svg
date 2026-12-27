@@ -14,7 +14,7 @@
 
 我还在探索 PostgreSQL 与 Redis 的性能调优，以及怎样让机器人在执行长任务时也能及时回消息。
 
-[项目](#projects)　·　[技术栈](#stack)　·　[贡献记录](#activity)　·　[联系我](#contact)
+[项目](#user-content-projects)　·　[技术栈](#user-content-stack)　·　[贡献记录](#user-content-activity)　·　[联系我](#user-content-contact)
 
 <a id="projects"></a>
 
@@ -63,15 +63,15 @@
 **后端与数据**
 
 <p align="center">
-<img src="assets/icons/axum.svg" alt="Axum" title="Axum" width="82" height="72" />
+<img src="assets/icons/axum-tile.svg" alt="Axum" title="Axum" width="82" height="72" />
 <img src="assets/icons/tokio.svg" alt="Tokio" title="Tokio" width="82" height="72" />
 <img src="assets/icons/nodejs.svg" alt="Node.js" title="Node.js" width="82" height="72" />
-<img src="assets/icons/graphql.svg" alt="GraphQL" title="GraphQL" width="82" height="72" />
+<img src="assets/icons/graphql-tile.svg" alt="GraphQL" title="GraphQL" width="82" height="72" />
 <img src="assets/icons/postgres.svg" alt="PostgreSQL" title="PostgreSQL" width="82" height="72" />
-<img src="assets/icons/mysql.svg" alt="MySQL" title="MySQL" width="82" height="72" />
+<img src="assets/icons/mysql-tile.svg" alt="MySQL" title="MySQL" width="82" height="72" />
 <img src="assets/icons/sqlite.svg" alt="SQLite" title="SQLite" width="82" height="72" />
 <img src="assets/icons/redis.svg" alt="Redis" title="Redis" width="82" height="72" />
-<img src="assets/icons/postman.svg" alt="Postman" title="Postman" width="82" height="72" />
+<img src="assets/icons/postman-tile.svg" alt="Postman" title="Postman" width="82" height="72" />
 </p>
 
 **前端与桌面**
@@ -79,27 +79,27 @@
 <p align="center">
 <img src="assets/icons/vue.svg" alt="Vue" title="Vue" width="82" height="72" />
 <img src="assets/icons/react.svg" alt="React" title="React" width="82" height="72" />
-<img src="assets/icons/leptos.svg" alt="Leptos" title="Leptos" width="82" height="72" />
+<img src="assets/icons/leptos-tile.svg" alt="Leptos" title="Leptos" width="82" height="72" />
 <img src="assets/icons/tauri.svg" alt="Tauri" title="Tauri" width="82" height="72" />
 <img src="assets/icons/vite.svg" alt="Vite" title="Vite" width="82" height="72" />
 <img src="assets/icons/html.svg" alt="HTML" title="HTML" width="82" height="72" />
 <img src="assets/icons/css.svg" alt="CSS" title="CSS" width="82" height="72" />
 <img src="assets/icons/tailwind.svg" alt="Tailwind CSS" title="Tailwind CSS" width="82" height="72" />
-<img src="assets/icons/sass.svg" alt="Sass" title="Sass" width="82" height="72" />
+<img src="assets/icons/sass-tile.svg" alt="Sass" title="Sass" width="82" height="72" />
 </p>
 
 **AI 与机器人**
 
 <p align="center">
-<img src="assets/icons/astrbot.svg" alt="AstrBot" title="AstrBot" width="82" height="72" />
+<img src="assets/icons/astrbot-tile.svg" alt="AstrBot" title="AstrBot" width="82" height="72" />
 <img src="assets/icons/chatgpt.svg" alt="ChatGPT" title="ChatGPT" width="82" height="72" />
 <img src="assets/icons/claude.svg" alt="Claude" title="Claude" width="82" height="72" />
 <img src="assets/icons/gemini.svg" alt="Gemini" title="Gemini" width="82" height="72" />
 <img src="assets/icons/ollama.svg" alt="Ollama" title="Ollama" width="82" height="72" />
 <img src="assets/icons/mcp.svg" alt="MCP" title="MCP" width="82" height="72" />
 <img src="assets/icons/langchain.svg" alt="LangChain" title="LangChain" width="82" height="72" />
-<img src="assets/icons/github-copilot.svg" alt="GitHub Copilot" title="GitHub Copilot" width="82" height="72" />
-<img src="assets/icons/cursor.svg" alt="Cursor" title="Cursor" width="82" height="72" />
+<img src="assets/icons/github-copilot-tile.svg" alt="GitHub Copilot" title="GitHub Copilot" width="82" height="72" />
+<img src="assets/icons/cursor-tile.svg" alt="Cursor" title="Cursor" width="82" height="72" />
 </p>
 
 **部署与监控**
@@ -111,9 +111,9 @@
 <img src="assets/icons/nginx.svg" alt="Nginx" title="Nginx" width="82" height="72" />
 <img src="assets/icons/caddy.svg" alt="Caddy" title="Caddy" width="82" height="72" />
 <img src="assets/icons/cloudflare.svg" alt="Cloudflare" title="Cloudflare" width="82" height="72" />
-<img src="assets/icons/github-actions.svg" alt="GitHub Actions" title="GitHub Actions" width="82" height="72" />
-<img src="assets/icons/prometheus.svg" alt="Prometheus" title="Prometheus" width="82" height="72" />
-<img src="assets/icons/grafana.svg" alt="Grafana" title="Grafana" width="82" height="72" />
+<img src="assets/icons/github-actions-tile.svg" alt="GitHub Actions" title="GitHub Actions" width="82" height="72" />
+<img src="assets/icons/prometheus-tile.svg" alt="Prometheus" title="Prometheus" width="82" height="72" />
+<img src="assets/icons/grafana-tile.svg" alt="Grafana" title="Grafana" width="82" height="72" />
 </p>
 
 **开发与测试**

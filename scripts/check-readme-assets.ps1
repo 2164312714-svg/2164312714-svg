@@ -42,7 +42,16 @@ foreach ($tag in [regex]::Matches($html, '(?is)<(?:img|source)\b[^>]+>')) {
     } catch { $problems.Add("Invalid SVG $path ($($_.Exception.Message))") }
 }
 foreach ($item in $known) {
+    # Old direct logo URLs remain available alongside their labeled versions.
+    if ($item -like 'assets/icons/*.svg' -and $used.Contains($item.Replace('.svg', '-tile.svg'))) { continue }
     if (!$used.Contains($item)) { $problems.Add("Unreferenced asset: $item") }
+}
+foreach ($nav in [regex]::Matches($readme, '\]\(#([^)]+)\)')) {
+    $target = $nav.Groups[1].Value
+    # GitHub namespaces custom IDs on the profile page.
+    if ($target -notmatch '^user-content-(.+)$' -or !$readme.Contains('id="' + $Matches[1] + '"')) {
+        $problems.Add("Unknown profile anchor: $target")
+    }
 }
 if ($used.Count -eq 0) { $problems.Add('No profile images were found.') }
 if ($problems.Count) { throw ($problems -join [Environment]::NewLine) }
