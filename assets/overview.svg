@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="196" viewBox="0 0 388 196" role="img">
+<title>1,904 contributions across 134 days</title>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#321c43}
+.small{font-size:13px;fill:#655c71}.head{font-size:17px;font-weight:bold}.base{fill:#f1ecf6}
+.panel{fill:#fff;stroke:#ded8e5}.bar{fill:#a889bd}.best{fill:#e95498}
+@media (prefers-color-scheme:dark){.panel{fill:#191723;stroke:#483f57}text{fill:#faf1ff}.small{fill:#ccc1da}.base{fill:#352b41}.bar{fill:#b69acd}.best{fill:#ff82bd}}
+</style>
+<rect class="panel" x=".5" y=".5" width="387" height="195" rx="14"/>
+<text class="head" x="24" y="34">Contributions</text>
+<text x="23" y="98" font-weight="bold" font-size="54">1,904</text>
+<path d="M25 114H358" stroke="#a889bd" stroke-opacity=".4"/>
+<text x="24" y="143" font-size="16"><tspan font-weight="bold">134</tspan> active days  ·  Peak of <tspan font-weight="bold">85</tspan> in one day</text>
+<text class="small" x="24" y="174">2025-12-28  –  2026-12-27</text>
+</svg>
